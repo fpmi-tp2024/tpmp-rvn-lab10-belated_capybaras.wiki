@@ -14,4 +14,4 @@
   Your browser does not support the video tag.
 </video>
 
-## (Ссылка на различные данные и диаграммы)[https://github.com/fpmi-tp2024/tpmp-rvn-lab10-belated_capybaras/tree/devExiDola/docs/Diagrams]
+## [Ссылка на различные данные и диаграммы](https://github.com/fpmi-tp2024/tpmp-rvn-lab10-belated_capybaras/tree/devExiDola/docs/Diagrams)
