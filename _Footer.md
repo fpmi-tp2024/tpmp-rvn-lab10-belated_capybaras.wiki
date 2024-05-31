@@ -14,8 +14,8 @@
 
 Предлагаем посмотреть остальные GitHubPages, md файлы или wikiPages:
 1. [MainReadmePage](https://github.com/fpmi-tp2024/tpmp-rvn-lab10-belated_capybaras/blob/devExiDola/README.md)
-2. [Functional requirements](https://github.com/fpmi-tp2024/tmpm-rvn-lab10-belated_capybaras/wiki/Functional-requirements)
-3. [Glossary](https://github.com/fpmi-tp2024/tmpm-rvn-lab10-belated_capybaras/wiki/Glossary)
-4. [Presentation](https://github.com/fpmi-tp2024/tmpm-rvn-lab10-belated_capybaras/wiki/Presentation)
-5. [Project Specification](https://github.com/fpmi-tp2024/tmpm-rvn-lab10-belated_capybaras/wiki/Project-Specification)
+2. [Functional requirements](https://github.com/fpmi-tp2024/tpmp-rvn-lab10-belated_capybaras/wiki/Functional-requirements)
+3. [Glossary](https://github.com/fpmi-tp2024/tpmp-rvn-lab10-belated_capybaras/wiki/Glossary)
+4. [Presentation](https://github.com/fpmi-tp2024/tpmp-rvn-lab10-belated_capybaras/wiki/Presentation)
+5. [Project Specification](https://github.com/fpmi-tp2024/tpmp-rvn-lab10-belated_capybaras/wiki/Project-Specification)
 
